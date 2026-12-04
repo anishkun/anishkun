@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="mailto:anish03anish@gmail.com"><img src="https://img.shields.io/badge/Email-anish03anish%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: anish03anish@gmail.com"/></a>
-  <a href="tel:+12144300574"><img src="https://img.shields.io/badge/Phone-%2B1%20214--430--0574-25A244?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone: +1 214-430-0574"/></a>
-  <a href="https://www.linkedin.com/in/anishkunda/"><img src="https://img.shields.io/badge/LinkedIn-anishkunda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: anishkunda"/></a>
-  <a href="assets/Anish_Kunda_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume (PDF)"/></a>
+  <a href="mailto:anish03anish@gmail.com"><img src="https://img.shields.io/badge/anish03anish%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: anish03anish@gmail.com"/></a>
+  <a href="tel:+12144300574"><img src="https://img.shields.io/badge/%2B1%20214--430--0574-25A244?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone: +1 214-430-0574"/></a>
+  <a href="https://www.linkedin.com/in/anishkunda/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: anishkunda"/></a>
+  <a href="assets/Anish_Kunda_Resume.pdf"><img src="https://img.shields.io/badge/Resume-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume (PDF)"/></a>
 </p>
 
 ## ⭐ Featured
